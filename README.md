@@ -1,6 +1,6 @@
 # Hi, I'm Jennifer Barron 👋
 
-**Operations Excellence | Process Improvement | Workforce Enablement | Analytics | AI-Assisted Workflow Design**
+**Process Improvement | Business Analytics | AI-Enabled Operations | Workforce & Knowledge Enablement**
 
 I design systems that reduce friction by making knowledge easier to find, decisions easier to understand, and processes easier to improve.
 
