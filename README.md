@@ -22,7 +22,7 @@ My work sits at the intersection of operations, analytics, knowledge management,
 
 | Project | What It Demonstrates | Links |
 |---------|----------------------|------|
-| **LifeOps** | Full-stack financial operating system for multi-inbox subscription tracking (60+ accounts), cash-flow velocity, BNPL management, and Poka-Yoke database error-proofing. | [Live Application](https://lifeops-os.lovable.app) • [Subdomain](https://subsync.jenniferbarron.online) • [GitHub](./chaos-os-analytics-framework) |
+| **LifeOps** | Full-stack financial operating system for multi-inbox subscription tracking (60+ accounts), cash-flow velocity, BNPL management, and Poka-Yoke database error-proofing. | [Live Application](https://lifeops-os.lovable.app) • [GitHub](./chaos-os-analytics-framework) |
 | **CareCommand** | AI-assisted care coordination platform that reduces cognitive load for caregivers navigating fragmented healthcare systems. | [Prototype](https://carecommand-companion.lovable.app) • [GitHub](https://github.com/jennbarron/carecommand-prototype) |
 | **Healthcare QA Operations System** | Healthcare operations dashboard for QA scorecards, KPI reporting, trend analysis, and operational visibility. | [Dashboard](https://public.tableau.com/views/HealthcareQAProgram12-WeekTrends/Dashboard1?:language=en-US&:sid=&:display_count=n&:origin=viz_share_link) • [GitHub](https://github.com/jennbarron/healthcare-qa-ops-system) |
 | **Relocation Intelligence Framework** | Decision-support platform for evaluating relocation options across healthcare, safety, education, housing, and financial priorities. | V1 Prototype • [GitHub](https://github.com/jennbarron/relocation-intelligence-framework) |
@@ -119,9 +119,9 @@ Target areas include:
 
 ## Let's Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jennifer%20Barron-0077B5?style=flat&logo=linkedin)](https://linkedin.com/in/jenniferbarronbizops)
-[![Portfolio](https://img.shields.io/badge/Portfolio-jenniferbarron.online-6D28D9?style=flat)](https://jenniferbarron.online)
-[![Email](https://img.shields.io/badge/Email-jenniferbarron%40jenniferbarron.online-0D9488?style=flat)](mailto:jenniferbarron@jenniferbarron.online)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jennifer%20Barron-0077B5?style=flat)](https://www.linkedin.com/in/jenniferbarronbizops/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-View%20My%20Work-174C50?style=flat)](https://jennifer-barron-operations.jennbarron-gpt.chatgpt.site/)
+[![Email](https://img.shields.io/badge/Email-jenniferbarron.ops%40outlook.com-174C50?style=flat)](mailto:jenniferbarron.ops@outlook.com)
 
 ---
 
